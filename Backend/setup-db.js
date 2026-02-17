@@ -9,7 +9,7 @@ const adminPool = new Pool({
   port: parseInt(process.env.DB_PORT) || 5432,
   database: 'postgres', // Connect to default postgres database
   user: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres',
+  password: process.env.DB_PASSWORD || 'ryevinent12561',
 });
 
 // Then connect to our application database
